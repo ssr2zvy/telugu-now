@@ -1,6 +1,6 @@
 # telugu-now
 
-Telugu audio and reading app with no English on the learning screens. Uses native speech corpora, a custom Telugu morphological parser, pixel-level glyph segmentation, and two-stage forced audio alignment. Users cycle through observations from curated datasets, where the learner must either type the audio played on the screen or speak the text displayed. The questions are followed by an answer page which gives either the correct audio or transcribed text. 
+Telugu audio and reading app with no English on the learning screens, leading with the thesis that translating between languages to learn words makes it slower to expand vocabulary in the long run. Uses native speech corpora, a custom Telugu morphological parser, pixel-level glyph segmentation, and two-stage forced audio alignment. Users cycle through observations from curated datasets, and the learner must either type the audio played on the screen or speak the text displayed. The questions are followed by an answer page which gives either the correct audio or transcribed text. 
 
 ```mermaid
 flowchart LR
